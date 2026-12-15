@@ -9,15 +9,9 @@ After relocating to Denmark, I decided to pursue my interest in software develop
 ### 💻 Technologies & Tools
 
 - **Languages:** JavaScript, HTML, CSS, SQL
-- **Frontend:** React
 - **Backend:** Node.js, Express.js
 - **Database:** SQLite, Knex.js
 - **Tools:** Git, GitHub, VS Code, Postman
-
-### 🚀 Projects
-
-- **Lunchbox Buddy** – A weekly lunchbox planning application, built with JavaScript and currently evolving into a full-stack application.
-- **Recipe Finder** – A React application that helps users discover recipes using an external API.
 
 ### 🌱 Currently Learning
 
@@ -32,6 +26,6 @@ I'm particularly interested in backend development, application architecture, AP
 
 ### 🤝 Let's Connect
 
-- [LinkedIn](ADD_YOUR_LINKEDIN_URL_HERE)
-- [GitHub](https://github.com/KNandiniyadav)
+- [LinkedIn](www.linkedin.com/in/nandini-koosuru)
+
 
