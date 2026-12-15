@@ -9,9 +9,16 @@ After relocating to Denmark, I decided to pursue my interest in software develop
 ### 💻 Technologies & Tools
 
 - **Languages:** JavaScript, HTML, CSS, SQL
+-  **Frontend:** React Fundamentals, React Router
 - **Backend:** Node.js, Express.js
 - **Database:** SQLite, Knex.js
 - **Tools:** Git, GitHub, VS Code, Postman, Vercel, DBeaver
+
+🚀 Projects
+
+Lunchbox Buddy – A weekly lunchbox planning application, built with JavaScript and currently evolving into a full-stack application.
+
+Recipe Finder – A React application that helps users discover recipes using an external API.
 
 ### 🌱 Currently Learning
 
@@ -20,12 +27,7 @@ After relocating to Denmark, I decided to pursue my interest in software develop
 - Authentication and authorization
 - Building full-stack applications
 
-### 🎯 My Interests
 
-I'm particularly interested in backend development, application architecture, APIs and building solutions that solve real-world problems.
-
-### 🤝 Let's Connect
-
- [LinkedIn](www.linkedin.com/in/nandini-koosuru)
+### 🤝 Let's Connect -  [LinkedIn](www.linkedin.com/in/nandini-koosuru)
 
 
