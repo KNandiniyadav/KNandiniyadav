@@ -11,7 +11,7 @@ After relocating to Denmark, I decided to pursue my interest in software develop
 - **Languages:** JavaScript, HTML, CSS, SQL
 - **Backend:** Node.js, Express.js
 - **Database:** SQLite, Knex.js
-- **Tools:** Git, GitHub, VS Code, Postman
+- **Tools:** Git, GitHub, VS Code, Postman, Vercel, DBeaver
 
 ### 🌱 Currently Learning
 
@@ -26,6 +26,6 @@ I'm particularly interested in backend development, application architecture, AP
 
 ### 🤝 Let's Connect
 
-- [LinkedIn](www.linkedin.com/in/nandini-koosuru)
+ [LinkedIn](www.linkedin.com/in/nandini-koosuru)
 
 
