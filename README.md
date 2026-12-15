@@ -14,7 +14,7 @@ After relocating to Denmark, I decided to pursue my interest in software develop
 - **Database:** SQLite, Knex.js
 - **Tools:** Git, GitHub, VS Code, Postman, Vercel, DBeaver
 
-🚀 Projects
+### 🚀 Projects
 
 Lunchbox Buddy – A weekly lunchbox planning application, built with JavaScript and currently evolving into a full-stack application.
 
